@@ -22,7 +22,7 @@ Pages you scroll like a film: 3D scenes and frame-by-frame film, directed by the
 
 ## VisionDiff
 
-<a href="https://github.com/mashrakiwork/VisionDiff-Tool"><img src="https://raw.githubusercontent.com/mashrakiwork/mashrakiwork/main/assets/buttons/visiondiff.svg?v=4" alt="VisionDiff on GitHub" height="30"></a>
+<a href="https://github.com/mashrakiwork/VisionDiff"><img src="https://raw.githubusercontent.com/mashrakiwork/mashrakiwork/main/assets/buttons/visiondiff.svg?v=4" alt="VisionDiff on GitHub" height="30"></a>
 
 A/B regression testing for vision-language models. Run a baseline and a candidate over the same dataset through LM Studio and get a statistical verdict instead of a vibe.
 
@@ -30,7 +30,7 @@ A/B regression testing for vision-language models. Run a baseline and a candidat
 
 ## Slice Overflow
 
-<a href="https://github.com/mashrakiwork/Pizzeria-Slice-Overflow-Website"><img src="https://raw.githubusercontent.com/mashrakiwork/mashrakiwork/main/assets/buttons/slice-overflow.svg?v=4" alt="Slice Overflow on GitHub" height="30"></a>
+<a href="https://github.com/mashrakiwork/Pizzeria-Slice-Overflow"><img src="https://raw.githubusercontent.com/mashrakiwork/mashrakiwork/main/assets/buttons/slice-overflow.svg?v=4" alt="Slice Overflow on GitHub" height="30"></a>
 
 Full-stack ordering platform built to production conventions.
 
@@ -38,7 +38,7 @@ Full-stack ordering platform built to production conventions.
 
 ## DepthConverter
 
-<a href="https://github.com/mashrakiwork/DepthConverter-App"><img src="https://raw.githubusercontent.com/mashrakiwork/mashrakiwork/main/assets/buttons/depthconverter.svg?v=4" alt="DepthConverter on GitHub" height="30"></a>
+<a href="https://github.com/mashrakiwork/DepthConverter"><img src="https://raw.githubusercontent.com/mashrakiwork/mashrakiwork/main/assets/buttons/depthconverter.svg?v=4" alt="DepthConverter on GitHub" height="30"></a>
 
 Offline 2D to 3D SBS conversion for VR headsets. Upscaling, monocular depth estimation and GPU stereo synthesis in one local pipeline, no cloud uploads.
 
